@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+tests/api/venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test results
+test-results/
+tests/web/test-results.json
+playwright-report/
+.coverage
+htmlcov/
+.pytest_cache/
+report.html
+tests/api/report.html
+tests/api/.pytest_cache/
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
